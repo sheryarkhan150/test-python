@@ -1,0 +1,31 @@
+{
+  "input_sha256": "8435b0a0a92a3c2d0f121bf311abf5baea0389c6a3c4828e8ece925831359ef9",
+  "output_sha256": "65e362efdccf73640fc329f2c7618851c8ca4a4e20f54d812cc409f10f5ee956",
+  "counts": {
+    "input_records": 7,
+    "kept": 4,
+    "blank": 1,
+    "duplicates": 1,
+    "quarantined": 1,
+    "trimmed_cells": 1,
+    "escaped_cells": 1,
+    "missing_required_cells": 1
+  },
+  "records_reconciled": true,
+  "options": {
+    "trim": true,
+    "deduplicate": true,
+    "spreadsheet_safe": true,
+    "encoding": "utf-8-sig",
+    "delimiter": ",",
+    "required": [
+      "email"
+    ]
+  },
+  "limitations": [
+    "No inferred corrections, fuzzy matches, date or numeric conversion.",
+    "Missing required values are flagged, not filled.",
+    "Record indexes are logical CSV records, not physical lines.",
+    "Audit and quarantine contain source data; keep client results private."
+  ]
+}

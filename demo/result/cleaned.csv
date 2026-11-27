@@ -1,0 +1,5 @@
+id,name,email,amount
+001,Ada,ada@example.com,12.50
+002,Lin,lin@example.com,19.00
+003,Sam,,7.25
+005,Example,"'=HYPERLINK(""example.invalid"")",0

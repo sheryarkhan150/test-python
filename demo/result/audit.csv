@@ -1,0 +1,7 @@
+record,column,action,before,after
+2,name,trim, Ada ,Ada
+3,,duplicate_record,,
+5,email,missing_required,,
+6,,quarantined_column_count,3,4
+7,,blank_record,,
+8,email,spreadsheet_escape,"'=HYPERLINK(""example.invalid"")","'=HYPERLINK(""example.invalid"")"
